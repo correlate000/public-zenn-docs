@@ -3,8 +3,8 @@ title: "discord.py v2.x スラッシュコマンド設計パターン ─ Cog分
 emoji: "⚡"
 type: "tech"
 topics: ["discord", "python", "discordpy", "bot", "cloudrun"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
