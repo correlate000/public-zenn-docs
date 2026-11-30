@@ -3,8 +3,8 @@ title: "macOS LaunchAgent × Python定期実行 ─ crontabより信頼性の高
 emoji: "⏰"
 type: "tech"
 topics: ["macos", "python", "automation", "launchagent", "backgroundjob"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
