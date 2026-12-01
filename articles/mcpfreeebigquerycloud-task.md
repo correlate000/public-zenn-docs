@@ -3,8 +3,8 @@ title: "MCPカスタムサーバーでfreee・BigQuery・Cloud Tasksを一本化
 emoji: "🧾"
 type: "tech"
 topics: ["mcp", "freee", "bigquery", "cloudtasks", "python"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
