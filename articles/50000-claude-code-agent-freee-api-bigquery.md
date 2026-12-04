@@ -3,8 +3,8 @@ title: "月5,000円→月0円達成 ─ Claude Code + freee API + BigQueryの無
 emoji: "💸"
 type: "tech"
 topics: ["claudecode", "bigquery", "gcp", "freee", "costreduction"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
