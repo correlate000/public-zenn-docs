@@ -3,8 +3,8 @@ title: "Claude Code Skill toolがopus-4-6[1M]を壊す落とし穴 ： model ove
 emoji: "⚠️"
 type: "tech"
 topics: ["claudecode", "ai", "debugging", "anthropic", "devtools"]
-published: false
-status: "publish-ready"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
