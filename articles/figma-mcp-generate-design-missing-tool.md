@@ -3,8 +3,8 @@ title: "Figma MCP の generate_figma_design だけがロードされない問題
 emoji: "🔍"
 type: "tech"
 topics: ["figma", "mcp", "claudecode", "debug", "ai"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
