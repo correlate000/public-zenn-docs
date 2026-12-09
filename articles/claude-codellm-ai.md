@@ -3,8 +3,8 @@ title: "AIが書いたテストコードは信用するな──Claude Codeで�
 emoji: "🧪"
 type: "tech"
 topics: ["claudecode", "testing", "llm", "python", "typescript"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
