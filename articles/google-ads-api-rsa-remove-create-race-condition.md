@@ -3,8 +3,8 @@ title: "Google Ads API で広告が消えた15秒間 ： REMOVE+CREATE競合エ�
 emoji: "🚨"
 type: "tech"
 topics: ["googleads", "python", "automation", "adgrants"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
