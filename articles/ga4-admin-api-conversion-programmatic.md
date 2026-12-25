@@ -3,8 +3,8 @@ title: "GA4コンバージョン設定をPythonで自動化 ： Admin API v1alph
 emoji: "📊"
 type: "tech"
 topics: ["ga4", "python", "gcp", "googleanalytics", "automation"]
-published: false
-status: "draft"
+published: true
+status: "published"
 publication_name: "correlate_dev"
 ---
 
